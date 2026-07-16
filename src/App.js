@@ -12,7 +12,7 @@ function App() {
       <div className="row justify-content-center">
         <div className="col-md-6">
           <div className="card text-center p-4">
-            <h1 style={{color: "blue", fontSize: "30px"}}>
+            <h1 style={{color: "orange", fontSize: "30px"}}>
               Welcome to React Learning, {userName}
             </h1>
 
